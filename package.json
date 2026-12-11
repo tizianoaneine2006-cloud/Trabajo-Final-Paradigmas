@@ -1,0 +1,10 @@
+{
+  "name": "paradigmas",
+  "version": "1.0.0",
+  "description": "Carpeta de trabajo de la materia Paradigmas",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/main.js"
+  },
+  "type": "commonjs"
+}

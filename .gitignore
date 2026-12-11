@@ -1,0 +1,18 @@
+# Dependencias
+node_modules/
+Listadetarea/node_modules/
+
+# Archivos compilados
+dist/
+Listadetarea/dist/
+
+# Variables de entorno
+.env
+.env.*
+
+# Logs
+npm-debug.log*
+
+# Archivos del sistema
+.DS_Store
+Thumbs.db

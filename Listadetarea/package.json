@@ -1,0 +1,14 @@
+{
+  "name": "listadetarea",
+  "version": "1.0.0",
+  "description": "Aplicación de gestión de tareas",
+  "type": "module",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/main.js"
+  },
+  "devDependencies": {
+    "@types/node": "^22.20.8",
+    "typescript": "^5.8.3"
+  }
+}
